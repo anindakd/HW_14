@@ -1,0 +1,239 @@
+@media (max-width: 991px) {
+    /* HERO */
+    .hero_title {
+        font-size: 38px;
+    }
+
+    .hero_img_wrap {
+        margin-top: 60px;
+    }
+
+    /* ABOUT */
+    .about_title {
+        font-size: 32px;
+    }
+
+    /* BRANDING */
+    .branding_box {
+        padding: 40px;
+    }
+    .branding_title {
+        font-size: 28px;
+    }
+
+    /* FEATURES */
+    .feature_card {
+        padding: 28px 20px;
+    }
+
+    /* HELP */
+    .help_title {
+        font-size: 30px;
+    }
+    .help_content {
+        padding-left: 0;
+        margin-top: 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* NAvbBR */
+    #nav{
+        padding: 20px 10px !important;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+    }
+    #nav .menu{
+        font-size: 35px;
+        padding: 0;
+        margin: 0;
+        border: 0;
+        background: transparent;
+    }
+    .offcanvas-start{
+        max-width: 80%; 
+    }
+
+    /* HERO */
+    #hero {
+        padding: 40px 0 30px;
+        text-align: center;
+    }
+    .hero_title {
+        font-size: 30px;
+    }
+    .hero_desc {
+        max-width: 100%;
+    }
+    .hero_btns {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .hero_social {
+        justify-content: center;
+    }
+    .hero_img_wrap {
+        max-width: 320px;
+        padding: 18px 18px 50px;
+    }
+    .tag_role {
+        left: 0;
+        top: -6%;
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+    .tag_search {
+        right: 2%;
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+    .hero_card {
+        left: 0;
+        bottom: -8%;
+        padding: 10px 14px;
+    }
+
+    /* ABOUT */
+    #about {
+        padding: 50px 0;
+        text-align: center;
+    }
+    .about_img_wrap {
+        max-width: 260px;
+        margin-bottom: 40px;
+    }
+    .about_title {
+        font-size: 28px;
+    }
+    .about_desc {
+        max-width: 100%;
+    }
+    .about_shape_circle {
+        width: 120px;
+        height: 120px;
+        right: 4%;
+        bottom: -6%;
+    }
+
+    /* FEATURES */
+    #features {
+        padding: 50px 0 10px;
+    }
+    .feature_card {
+        padding: 30px 24px;
+    }
+    .feature_icon {
+        width: 60px;
+        height: 60px;
+    }
+    .icon_inner img {
+        width: 28px;
+        height: 28px;
+    }
+    .feature_title {
+        font-size: 16px;
+    }
+    .feature_desc {
+        font-size: 13.5px;
+    }
+
+    /* BRANDING */
+    #branding {
+        padding: 10px 0 50px;
+        text-align: center;
+    }
+    .branding_box {
+        padding: 34px 22px;
+    }
+    .branding_card_wrap {
+        margin-bottom: 30px;
+    }
+    .branding_card_img {
+        max-width: 220px;
+    }
+    .branding_title {
+        font-size: 26px;
+    }
+    .branding_desc {
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .branding_shape {
+        width: 44px;
+    }
+    .branding_arrow {
+        display: none;
+    }
+
+    /* HELP */
+    #help {
+        padding: 50px 0;
+        text-align: center;
+    }
+    .help_list {
+        max-width: 100%;
+        margin-bottom: 50px;
+    }
+    .help_item {
+        padding: 14px 18px;
+    }
+    .help_stats {
+        justify-content: center;
+        gap: 40px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    /* HERO */
+    .hero_title {
+        font-size: 26px;
+    }
+    .hero_btns {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .btn_primary,
+    .btn_outline {
+        justify-content: center;
+    }
+    .hero_img_wrap {
+        max-width: 260px;
+        padding: 14px 14px 44px;
+    }
+
+    /* ABOUT */
+    .about_title {
+        font-size: 24px;
+    }
+    .about_img_wrap {
+        max-width: 220px;
+    }
+
+    /* FEATURES */
+    .feature_card {
+        padding: 26px 18px;
+    }
+
+    /* BRANDING */
+    .branding_box {
+        padding: 26px 16px;
+    }
+    .branding_card_img {
+        max-width: 180px;
+    }
+    .branding_title {
+        font-size: 22px;
+    }
+
+    /* HELP */
+    .help_title {
+        font-size: 26px;
+    }
+    .help_stats {
+        gap: 24px;
+    }
+    .help_stat h3 {
+        font-size: 28px;
+    }
+}
